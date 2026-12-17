@@ -1,6 +1,6 @@
 # Module B Zenith Hauler
-# link 0 = @vault (6, 9)
-# link 1 = @message (18, 10)
+# link 0 = @vault (vault1 at 3, 7..5, 9)
+# link 1 = @message (message1 at 8, 7)
 getlink vault 0
 getlink msg 1
 

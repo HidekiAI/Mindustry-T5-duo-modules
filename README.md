@@ -5,8 +5,8 @@ Two modular Mindustry **Schemacode** (`*.msch.sc`) definitions and their standal
 ## Repository Layout (6 Files)
 - `schematics/module_a_t1_t3.msch.sc` — T1 -> T2 -> T3 chain with a `3x3` Payload Conveyor output, `@vault` buffer, `@cryofluid-mixer`, unfiltered `@unloader` blocks, and embedded `@zenith` core-hauling logic.
 - `schematics/module_b_t4_t5.msch.sc` — `3x3` Payload Conveyor input into T4 Exponential Reconstructor (`7x7`) -> T5 Tetrative Reconstructor (`9x9`), `@vault` buffer, `3x` `@cryofluid-mixer` blocks, unfiltered `@unloader` blocks, and embedded high-water `@zenith` hauling logic.
-- `logic/module_a_zenith.mlog` — Standalone CPU script for Module A (`link 0` = `@vault`, `link 1` = `@message`). Targets: `320` Titanium/Silicon/Graphite, `240` Metaglass/Lead/Copper.
-- `logic/module_b_zenith.mlog` — Standalone CPU script for Module B (`link 0` = `@vault`, `link 1` = `@message`). Targets: `640` Titanium/Silicon, `480` Plastanium, `400` Surge Alloy, `320` Phase Fabric.
+- `logic/module_a_zenith.mlog` — Standalone CPU script for Module A (`link 0` = `vault1`, `link 1` = `message1`). Targets: `320` Titanium/Silicon/Graphite, `240` Metaglass/Lead/Copper.
+- `logic/module_b_zenith.mlog` — Standalone CPU script for Module B (`link 0` = `vault1`, `link 1` = `message1`). Targets: `640` Titanium/Silicon, `480` Plastanium, `400` Surge Alloy, `320` Phase Fabric.
 - `scripts/compile_schematics.sh` — Linux Bash helper script to check/compile Schemacode files and copy `.msch` outputs into Mindustry's schematic directory when present.
 - `README.md` — This documentation file.
 
